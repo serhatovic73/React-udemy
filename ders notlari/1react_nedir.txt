@@ -1,0 +1,67 @@
+Tamam 👍 Aşağıya **txt dosyasına direkt yapıştırabileceğin sade ve düzenli bir metin** bırakıyorum:
+
+---
+
+REACT NEDİR?
+
+React, kullanıcı arayüzü (UI) geliştirmek için kullanılan bir JavaScript kütüphanesidir.
+2013 yılında Facebook (Meta) tarafından geliştirilmiştir.
+
+React genellikle web uygulamaları geliştirmek için kullanılır. Özellikle tek sayfalı uygulamalar (SPA - Single Page Application) yapmak için tercih edilir.
+
+---
+
+REACT NE İŞE YARAR?
+
+React ile şunlar yapılabilir:
+
+* Web siteleri
+* Admin panelleri
+* E-ticaret siteleri
+* Dashboard uygulamaları
+* Mobil uygulamalar (React Native ile)
+
+---
+
+REACT'İN TEMEL MANTIĞI
+
+React’in temel mantığı şudur:
+
+UI = Verinin (State’in) bir yansımasıdır.
+
+Yani veri değiştiğinde ekran otomatik olarak güncellenir.
+
+---
+
+COMPONENT NEDİR?
+
+React’te her şey bir componenttir.
+
+Örneğin bir web sitesinde:
+
+* Header
+* Navbar
+* İçerik alanı
+* Footer
+
+Bunların hepsi ayrı ayrı component olabilir.
+
+Component yapısı sayesinde kod daha düzenli ve tekrar kullanılabilir olur.
+
+---
+
+REACT'İN AVANTAJLARI
+
+* Kod tekrarını azaltır
+* Büyük projelerde düzen sağlar
+* Performanslıdır (Virtual DOM kullanır)
+* Geniş bir topluluğa sahiptir
+
+---
+
+ÖZET
+
+React, modern ve dinamik web uygulamaları geliştirmek için kullanılan güçlü ve popüler bir JavaScript kütüphanesidir.
+
+---
+

@@ -1,0 +1,8 @@
+#dosya olusturma 
+npm create vite@latest
+
+#projeyi calistirma
+npm run dev
+
+#tüm veriler main.jsx de toplanir oradan index.html le aktarilir sonrada root id li 
+# div e tüm veriler aktarilir

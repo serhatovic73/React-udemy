@@ -1,0 +1,61 @@
+COMPONENT NEDİR?
+
+Component (Bileşen), React’te arayüzü oluşturan en küçük yapı taşlarıdır.
+
+Bir web sitesindeki her bölüm ayrı bir component olabilir.
+
+Örneğin:
+
+* Header (üst kısım)
+* Navbar (menü)
+* Kart yapısı
+* Footer (alt kısım)
+* Buton
+* Form
+
+Hepsi ayrı ayrı component olarak yazılabilir.
+
+---
+
+COMPONENT NE İŞE YARAR?
+
+Component yapısı sayesinde:
+
+* Kod daha düzenli olur.
+* Aynı yapı tekrar tekrar kullanılabilir.
+* Büyük projeler daha kolay yönetilir.
+* Hataları bulmak daha kolay olur.
+
+---
+
+COMPONENT MANTIĞI
+
+React’te her şey component mantığı ile çalışır.
+
+Bir sayfa aslında birçok küçük componentin birleşiminden oluşur.
+
+Yani:
+
+Sayfa = Component + Component + Component
+
+---
+
+COMPONENT TÜRLERİ
+
+1. Functional Component (Fonksiyonel Component)
+   En yaygın kullanılan türdür.
+
+Örnek:
+
+function Header() {
+return <h1>Merhaba</h1>;
+}
+
+2. Class Component
+   Eski yöntemdir, artık genelde kullanılmaz.
+
+---
+
+ÖZET
+
+Component, React’te arayüzü parçalara bölerek daha düzenli ve tekrar kullanılabilir şekilde yazmamızı sağlayan yapı taşlarıdır.
